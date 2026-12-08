@@ -171,7 +171,7 @@ const Contact = () => {
               <h2 className="text-2xl font-bold mb-6">Quick Connect</h2>
               <div className="space-y-4">
                 <a
-                  href="https://wa.me/9044910449"
+                  href="https://wa.me/919100129838"
                   className="flex items-center space-x-4 p-4 rounded-lg border border-gray-200 hover:border-[#F7B58D] hover:bg-[#F7B58D]/5 transition-all duration-200 group"
                 >
                   <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center group-hover:bg-green-200 transition-colors duration-200">
@@ -197,7 +197,7 @@ const Contact = () => {
                 </a>
 
                 <a
-                  href="tel:+919044910449"
+                  href="tel:+919100129838"
                   className="flex items-center space-x-4 p-4 rounded-lg border border-gray-200 hover:border-[#F7B58D] hover:bg-[#F7B58D]/5 transition-all duration-200 group"
                 >
                   <div className="w-12 h-12 bg-[#F7B58D]/20 rounded-full flex items-center justify-center group-hover:bg-[#F7B58D]/30 transition-colors duration-200">
@@ -205,7 +205,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold">Phone</h3>
-                    <p className="text-gray-600 text-sm">For partnerships & collaborations</p>
+                    <p className="text-gray-600 text-sm">+91 91001 29838</p>
                   </div>
                 </a>
               </div>

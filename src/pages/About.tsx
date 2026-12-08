@@ -143,10 +143,10 @@ const About = () => {
           </div>
           
           <div className="flex justify-center space-x-6">
-            <a href="https://www.youtube.com/@magsmenindia" className="text-gray-400 hover:text-[#F7B58D] transition-colors duration-200">
+            <a href="https://www.youtube.com/@Intalkswithsandeep" className="text-gray-400 hover:text-[#F7B58D] transition-colors duration-200">
               <Youtube className="w-6 h-6" />
             </a>
-            <a href="https://www.instagram.com/thesandeepn/" className="text-gray-400 hover:text-[#F7B58D] transition-colors duration-200">
+            <a href="https://www.instagram.com/intalkswithsandeep/" className="text-gray-400 hover:text-[#F7B58D] transition-colors duration-200">
               <Instagram className="w-6 h-6" />
             </a>
             <a href="https://www.linkedin.com/in/itsnsandeep/" className="text-gray-400 hover:text-[#F7B58D] transition-colors duration-200">

@@ -29,7 +29,7 @@ const Footer = () => {
             <div className="flex space-x-3">
               {/* YouTube */}
               <a
-    href="https://www.youtube.com/@Intalkspodcast"
+    href="https://www.youtube.com/@Intalkswithsandeep"
     className="w-8 h-8 flex items-center justify-center rounded-full bg-[#FF0000] text-white hover:opacity-80 transition"
     aria-label="YouTube"
   >
@@ -76,7 +76,7 @@ const Footer = () => {
 
   {/* Instagram */}
   <a
-    href="https://www.instagram.com/intalkspodcast/"
+    href="https://www.instagram.com/intalkswithsandeep/"
     className="w-8 h-8 flex items-center justify-center rounded-full bg-[#E4405F] text-white hover:opacity-80 transition"
     aria-label="Instagram"
   >
