@@ -50,6 +50,7 @@ import guest46 from "../assets/episode46.jpeg"
 import guest47 from "../assets/episode47.jpg"
 import guest48 from "../assets/episode48.jpg"
 import guest49 from "../assets/episode49.jpg"
+import guest50 from "../assets/episode50.jpg"
 
 interface Guest {
   id: number;
@@ -401,6 +402,13 @@ const GuestWall = () => {
       role: "Relationships, Family & Spirituality",
       image: guest49,
       company: "Relationships, Family & Spirituality"
+    },
+    {
+     id: 50,
+      name: "VSR Murthy",
+      role: "Spirituality & Personal Growth",
+      image: guest50,
+      company: "Spirituality & Personal Growth"
     },
 
   ];
