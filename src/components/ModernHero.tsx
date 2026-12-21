@@ -28,7 +28,7 @@ const ModernHero = () => {
 
         <div className="mt-3 flex flex-col items-start gap-2 sm:mt-7 sm:flex-row sm:gap-4">
           <a
-            href="https://www.youtube.com/watch?v=p7QP0Xhz4K4&t=1509s"
+            href="https://www.youtube.com/watch?v=XhCpdp80_w4"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex w-full max-w-[240px] items-center justify-center rounded-xl bg-gradient-to-r from-[#F7B58D] to-[#FFD700] px-3 py-2.5 text-[11px] font-bold text-[#111111] shadow-lg transition-transform duration-300 hover:-translate-y-1 sm:w-auto sm:max-w-none sm:px-6 sm:py-3.5 sm:text-base"
